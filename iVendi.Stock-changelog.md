@@ -1,7 +1,7 @@
 # iVendi.Stock Changelog
 
 * ANother change to prompt action
-    * [a404adf27783d0ae76669f0f9dec190c054e5bbe](https://github.com/lauraivendi/test-wiki-docs/commit/a404adf27783d0ae76669f0f9dec190c054e5bbe)
+    * a404adf27783d0ae76669f0f9dec190c054e5bbe
     * [Laura Armitage](mailto:laura.armitage@ivendi.com)
     * Fri Jul 24 14:55:44 2020 +0100
 
