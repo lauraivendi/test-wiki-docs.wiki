@@ -16,7 +16,7 @@ Application
 
 ##### Summary
 
-This is some class
+This is some class with a change
 
 <a name='M-Application-SomeClass-SomeFunction-System-String,System-Double-'></a>
 ### SomeFunction(parameter1,parameter2) `method`
