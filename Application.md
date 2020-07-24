@@ -54,7 +54,7 @@ SomeFunction("some string", 123.45);
 
 ##### Summary
 
-Some function with params `parameter1` and `parameter2`.
+Some function with params `parameter1` and `parameter2`. ANother edit
 
 ##### Returns
 
